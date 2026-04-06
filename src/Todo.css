@@ -1,0 +1,23 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  background-image: url('/bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.todo-container {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 24px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: sans-serif;
+  background-color: rgba(255, 255, 255, 0.85);
+}
+
+.todo-container h1 {
+  text-align: center;
+  margin-bottom: 16px;
+}
